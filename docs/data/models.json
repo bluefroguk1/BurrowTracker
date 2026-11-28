@@ -1,6 +1,6 @@
 {
  "source": "https://www.oathswornminiatures.co.uk/c/4553237/1/burrows-badgers.html",
- "last_poll": "2026-11-22T22:36:44Z",
+ "last_poll": "2026-11-28T22:52:52Z",
  "last_poll_trigger": "scheduled",
  "seed_poll": "2026-10-14T09:25:53Z",
  "new_since": "2026-11-13T22:44:07Z",
@@ -378,6 +378,15 @@
    "new": 0,
    "restocked": 0,
    "delisted": 0
+  },
+  {
+   "time": "2026-11-28T22:52:52Z",
+   "trigger": "scheduled",
+   "initial": false,
+   "count": 227,
+   "new": 0,
+   "restocked": 8,
+   "delisted": 0
   }
  ],
  "models": [
@@ -407,7 +416,7 @@
    "codes": [
     "BB166a"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -438,7 +447,7 @@
    "codes": [
     "BB158"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -457,8 +466,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F7/87737847.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 3,
-   "status": "Low stock",
+   "stock_qty": 10,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -467,7 +476,7 @@
    "codes": [
     "BB26"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -496,7 +505,7 @@
    "codes": [
     "BB77"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -518,7 +527,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/37/87828023.jpg",
    "price": 5.3,
    "price_ex_vat": 4.42,
-   "stock_qty": 3,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -528,7 +537,7 @@
    "codes": [
     "BB38"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -551,7 +560,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/50/87757904.jpg",
    "price": 6.0,
    "price_ex_vat": 5.0,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -561,7 +570,7 @@
    "codes": [
     "BB182"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -592,7 +601,7 @@
    "codes": [
     "BB206"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -611,7 +620,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/0B/87474955.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 93,
+   "stock_qty": 92,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -621,7 +630,7 @@
    "codes": [
     "BB85"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -640,7 +649,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/C2/87474626.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 42,
+   "stock_qty": 39,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -650,7 +659,7 @@
    "codes": [
     "BB04"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -671,7 +680,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/3C/87828284.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 51,
+   "stock_qty": 50,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -681,7 +690,7 @@
    "codes": [
     "BB205"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -700,7 +709,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/B9/87603129.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 62,
+   "stock_qty": 60,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -710,7 +719,7 @@
    "codes": [
     "BB142"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -729,7 +738,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/85/87474821.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 98,
+   "stock_qty": 97,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -739,7 +748,7 @@
    "codes": [
     "BB52"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -758,8 +767,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/AB/87474859.jpg",
    "price": 9.0,
    "price_ex_vat": 7.5,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 6,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -768,7 +777,7 @@
    "codes": [
     "BB54"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -790,7 +799,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/FA/87720698.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 9,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -800,7 +809,7 @@
    "codes": [
     "BB176"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -819,8 +828,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/54/87474772.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 5,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -829,7 +838,7 @@
    "codes": [
     "BB36"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -850,7 +859,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/A1/87603105.jpg",
    "price": 15.0,
    "price_ex_vat": 12.5,
-   "stock_qty": 42,
+   "stock_qty": 41,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -860,7 +869,7 @@
    "codes": [
     "BB131"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -889,7 +898,7 @@
    "codes": [
     "BB213"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -908,7 +917,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/10/87474960.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 96,
+   "stock_qty": 94,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -918,7 +927,7 @@
    "codes": [
     "BB86"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -950,7 +959,7 @@
    "codes": [
     "BB42"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -982,7 +991,7 @@
    "codes": [
     "BB125"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1011,7 +1020,7 @@
    "codes": [
     "BB24"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1040,7 +1049,7 @@
    "codes": [
     "BB23"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1062,7 +1071,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EC/87720684.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -1072,7 +1081,7 @@
    "codes": [
     "BB169"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -1091,8 +1100,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/13/87474707.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 1,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -1101,7 +1110,7 @@
    "codes": [
     "BB22"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1130,7 +1139,7 @@
    "codes": [
     "BB118"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1149,8 +1158,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F0/87474928.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 1,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -1159,11 +1168,11 @@
    "codes": [
     "BB74"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": null,
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9144272",
@@ -1181,7 +1190,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/3D/87828029.jpg",
    "price": 6.5,
    "price_ex_vat": 5.42,
-   "stock_qty": 7,
+   "stock_qty": 5,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -1191,7 +1200,7 @@
    "codes": [
     "BB40"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1220,7 +1229,7 @@
    "codes": [
     "BB119"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1239,7 +1248,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/02/87838210.jpg",
    "price": 30.0,
    "price_ex_vat": 25.0,
-   "stock_qty": 4,
+   "stock_qty": 20,
    "status": "In stock",
    "section": "extras",
    "categories": [
@@ -1247,7 +1256,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1274,7 +1283,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1301,7 +1310,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1320,8 +1329,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/40/87840576.jpg",
    "price": 36.0,
    "price_ex_vat": 30.0,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "extras",
    "categories": [
     "Miniatures",
@@ -1373,11 +1382,11 @@
     "BB217",
     "BB218"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": "2026-10-16T19:59:42Z",
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9363669",
@@ -1392,8 +1401,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/43/87840579.jpg",
    "price": 36.0,
    "price_ex_vat": 30.0,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "extras",
    "categories": [
     "Miniatures",
@@ -1445,11 +1454,11 @@
     "BB222",
     "BB223"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": "2026-10-16T19:59:42Z",
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9414740",
@@ -1464,7 +1473,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/5E/87475038.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 2,
+   "stock_qty": 3,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -1474,7 +1483,7 @@
    "codes": [
     "BB112"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-11-13T22:44:07Z",
    "is_new": false,
@@ -1505,7 +1514,7 @@
    "codes": [
     "BB143"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-30T21:37:51Z",
    "is_new": false,
@@ -1524,7 +1533,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/C2/87720642.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 9,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -1534,7 +1543,7 @@
    "codes": [
     "BB84"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-30T21:37:51Z",
    "is_new": false,
@@ -1566,7 +1575,7 @@
    "codes": [
     "BB167"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1597,7 +1606,7 @@
    "codes": [
     "BB91"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1618,8 +1627,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/0E/87707406.jpg",
    "price": 7.5,
    "price_ex_vat": 6.25,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 12,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -1628,7 +1637,7 @@
    "codes": [
     "BB55"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1657,7 +1666,7 @@
    "codes": [
     "BB69"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1676,7 +1685,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/CD/87474637.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 15,
+   "stock_qty": 13,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -1686,7 +1695,7 @@
    "codes": [
     "BB06"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1705,8 +1714,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E1/87814113.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 0,
+   "status": "Out of stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -1715,7 +1724,7 @@
    "codes": [
     "BB50"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1734,8 +1743,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/11/87474705.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 12,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -1744,7 +1753,7 @@
    "codes": [
     "BB21"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1775,7 +1784,7 @@
    "codes": [
     "BB183"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1794,7 +1803,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/C3/87603139.jpg",
    "price": 7.5,
    "price_ex_vat": 6.25,
-   "stock_qty": 3,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -1804,7 +1813,7 @@
    "codes": [
     "BB147"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1833,7 +1842,7 @@
    "codes": [
     "BB181"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1862,7 +1871,7 @@
    "codes": [
     "BB67"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-11-13T22:44:07Z",
    "is_new": false,
@@ -1891,7 +1900,7 @@
    "codes": [
     "BB113"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1910,7 +1919,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EF/87474671.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 2,
+   "stock_qty": 1,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -1920,7 +1929,7 @@
    "codes": [
     "BB11"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1947,7 +1956,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1976,7 +1985,7 @@
    "codes": [
     "BB35"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -1995,8 +2004,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/0A/87474698.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2005,7 +2014,7 @@
    "codes": [
     "BB19"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2036,7 +2045,7 @@
    "codes": [
     "BB133"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2055,7 +2064,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/03/87828227.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 6,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2065,7 +2074,7 @@
    "codes": [
     "BB190"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2094,7 +2103,7 @@
    "codes": [
     "BB140"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2113,8 +2122,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/FC/87737852.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 12,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2123,7 +2132,7 @@
    "codes": [
     "BB93"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2142,8 +2151,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F3/87474675.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 11,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2152,7 +2161,7 @@
    "codes": [
     "BB12"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-11-13T22:44:07Z",
    "is_new": false,
@@ -2181,7 +2190,7 @@
    "codes": [
     "BB94"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2210,7 +2219,7 @@
    "codes": [
     "BB43"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2231,8 +2240,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/BD/87603133.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2241,7 +2250,7 @@
    "codes": [
     "BB144"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2260,7 +2269,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E6/87660006.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 8,
+   "stock_qty": 7,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2270,7 +2279,7 @@
    "codes": [
     "BB150"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2291,7 +2300,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/22/87474722.jpg",
    "price": 15.0,
    "price_ex_vat": 12.5,
-   "stock_qty": 10,
+   "stock_qty": 9,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2301,7 +2310,7 @@
    "codes": [
     "BB25"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2320,7 +2329,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/04/87474692.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 10,
+   "stock_qty": 9,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2330,7 +2339,7 @@
    "codes": [
     "BB17"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2349,7 +2358,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/5B/87757915.jpg",
    "price": 36.0,
    "price_ex_vat": 30.0,
-   "stock_qty": 26,
+   "stock_qty": 25,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2359,7 +2368,7 @@
    "codes": [
     "BB186"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2388,7 +2397,7 @@
    "codes": [
     "BB198"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2417,7 +2426,7 @@
    "codes": [
     "BB196"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2436,7 +2445,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/0E/87828238.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2446,7 +2455,7 @@
    "codes": [
     "BB193"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2467,8 +2476,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F6/87474678.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 2,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2477,11 +2486,11 @@
    "codes": [
     "BB13"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": "2026-10-23T20:32:30Z",
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9144258",
@@ -2498,8 +2507,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/2B/87474731.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 16,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2508,7 +2517,7 @@
    "codes": [
     "BB27"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-11-13T22:44:07Z",
    "is_new": false,
@@ -2527,8 +2536,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/29/87828265.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 8,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2537,7 +2546,7 @@
    "codes": [
     "BB200"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2569,7 +2578,7 @@
    "codes": [
     "BB41"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2598,7 +2607,7 @@
    "codes": [
     "BB95"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2627,7 +2636,7 @@
    "codes": [
     "BB114"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2646,8 +2655,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/54/87828308.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 3,
-   "status": "Low stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2656,7 +2665,7 @@
    "codes": [
     "BB210"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2675,8 +2684,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/89/87474825.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 10,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2685,7 +2694,7 @@
    "codes": [
     "BB53"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2704,7 +2713,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EE/87474926.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 8,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2714,7 +2723,7 @@
    "codes": [
     "BB73"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2735,7 +2744,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/DE/87720670.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 6,
+   "stock_qty": 5,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2745,7 +2754,7 @@
    "codes": [
     "BB164"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2764,7 +2773,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/DB/87474651.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 7,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2774,7 +2783,7 @@
    "codes": [
     "BB08"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2793,7 +2802,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/B7/87603127.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 11,
+   "stock_qty": 10,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2803,7 +2812,7 @@
    "codes": [
     "BB141"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2822,8 +2831,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/CA/87474890.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 12,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -2832,7 +2841,7 @@
    "codes": [
     "BB63"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2861,7 +2870,7 @@
    "codes": [
     "BB47"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2892,7 +2901,7 @@
    "codes": [
     "BB163"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2911,7 +2920,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/50/87475024.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 11,
+   "stock_qty": 10,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -2921,7 +2930,7 @@
    "codes": [
     "BB107"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2950,7 +2959,7 @@
    "codes": [
     "BB188"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -2979,7 +2988,7 @@
    "codes": [
     "BB02"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3001,8 +3010,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F2/87720690.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3011,7 +3020,7 @@
    "codes": [
     "BB173"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3032,7 +3041,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/A7/87603111.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 11,
+   "stock_qty": 10,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3042,7 +3051,7 @@
    "codes": [
     "BB134"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3061,7 +3070,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F9/87828217.jpg",
    "price": 9.0,
    "price_ex_vat": 7.5,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3071,7 +3080,7 @@
    "codes": [
     "BB187"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3103,7 +3112,7 @@
    "codes": [
     "BB166b"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3132,7 +3141,7 @@
    "codes": [
     "BB191"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-11-13T22:44:07Z",
    "is_new": false,
@@ -3151,8 +3160,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/2B/87474987.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 5,
-   "status": "In stock",
+   "stock_qty": 1,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3161,7 +3170,7 @@
    "codes": [
     "BB96"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3182,8 +3191,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/38/87474744.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 5,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3192,7 +3201,7 @@
    "codes": [
     "BB30"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3211,7 +3220,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/1D/87828253.jpg",
    "price": 9.0,
    "price_ex_vat": 7.5,
-   "stock_qty": 85,
+   "stock_qty": 84,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3221,7 +3230,7 @@
    "codes": [
     "BB197"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3250,7 +3259,7 @@
    "codes": [
     "BB115"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3281,7 +3290,7 @@
    "codes": [
     "BB155"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3310,7 +3319,7 @@
    "codes": [
     "BB211"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3339,7 +3348,7 @@
    "codes": [
     "BB05"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3372,7 +3381,7 @@
    "codes": [
     "BB208"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3405,7 +3414,7 @@
    "codes": [
     "BB129"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3428,8 +3437,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/99/87603097.jpg",
    "price": 11.0,
    "price_ex_vat": 9.17,
-   "stock_qty": 3,
-   "status": "Low stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3438,7 +3447,7 @@
    "codes": [
     "BB122"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3461,7 +3470,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/9F/87603103.jpg",
    "price": 10.0,
    "price_ex_vat": 8.33,
-   "stock_qty": 5,
+   "stock_qty": 10,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3471,7 +3480,7 @@
    "codes": [
     "BB130"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3500,7 +3509,7 @@
    "codes": [
     "BB199"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3529,7 +3538,7 @@
    "codes": [
     "BB07"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3558,7 +3567,7 @@
    "codes": [
     "BB62"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3577,7 +3586,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/59/87664985.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 6,
+   "stock_qty": 5,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3587,7 +3596,7 @@
    "codes": [
     "BB108"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3616,7 +3625,7 @@
    "codes": [
     "BB79"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3645,7 +3654,7 @@
    "codes": [
     "BB97"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3674,7 +3683,7 @@
    "codes": [
     "BB178"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3703,7 +3712,7 @@
    "codes": [
     "BB03"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3725,7 +3734,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F5/87720693.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 7,
+   "stock_qty": 6,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3735,7 +3744,7 @@
    "codes": [
     "BB174"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3756,7 +3765,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/4C/87475020.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 6,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3766,7 +3775,7 @@
    "codes": [
     "BB106"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3797,7 +3806,7 @@
    "codes": [
     "BB162"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3818,8 +3827,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/C0/87720640.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3828,7 +3837,7 @@
    "codes": [
     "BB81"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3847,7 +3856,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/0B/87828235.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 3,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -3857,7 +3866,7 @@
    "codes": [
     "BB192"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3876,8 +3885,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/B3/87474611.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 18,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3886,7 +3895,7 @@
    "codes": [
     "BB01"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3905,7 +3914,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/38/87828280.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 6,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -3915,7 +3924,7 @@
    "codes": [
     "BB204"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3944,7 +3953,7 @@
    "codes": [
     "BB148"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -3963,8 +3972,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F2/87474930.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 5,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -3973,7 +3982,7 @@
    "codes": [
     "BB75"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4002,7 +4011,7 @@
    "codes": [
     "BB45"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4033,7 +4042,7 @@
    "codes": [
     "BB153"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4052,8 +4061,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/42/87828034.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4062,7 +4071,7 @@
    "codes": [
     "BB78"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4091,7 +4100,7 @@
    "codes": [
     "BB60"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4120,7 +4129,7 @@
    "codes": [
     "BB57"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4139,8 +4148,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/46/87828038.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4149,7 +4158,7 @@
    "codes": [
     "BB59"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4168,7 +4177,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/BE/87720638.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 8,
+   "stock_qty": 5,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -4178,7 +4187,7 @@
    "codes": [
     "BB46"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4207,7 +4216,7 @@
    "codes": [
     "BB177"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4226,8 +4235,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/15/87828245.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 5,
-   "status": "In stock",
+   "stock_qty": 2,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4236,7 +4245,7 @@
    "codes": [
     "BB195"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4267,7 +4276,7 @@
    "codes": [
     "BB136"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4288,8 +4297,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/35/87828277.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 7,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4298,11 +4307,11 @@
    "codes": [
     "BB203"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": null,
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9311850",
@@ -4317,8 +4326,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/3E/87763262.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4327,7 +4336,7 @@
    "codes": [
     "BB80"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4346,7 +4355,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/C1/87603137.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 7,
+   "stock_qty": 6,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -4356,7 +4365,7 @@
    "codes": [
     "BB146"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4375,7 +4384,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/26/87157542.jpg",
    "price": 8.0,
    "price_ex_vat": 6.67,
-   "stock_qty": 72,
+   "stock_qty": 70,
    "status": "In stock",
    "section": "extras",
    "categories": [
@@ -4383,7 +4392,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4402,7 +4411,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E5/87660005.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 3,
+   "stock_qty": 1,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -4412,7 +4421,7 @@
    "codes": [
     "BB151"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4444,7 +4453,7 @@
    "codes": [
     "BB39"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-23T20:32:30Z",
    "is_new": false,
@@ -4473,7 +4482,7 @@
    "codes": [
     "BB121"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4492,7 +4501,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/80/87603072.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -4502,7 +4511,7 @@
    "codes": [
     "BB44"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4521,8 +4530,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/8C/87603084.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 16,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4531,7 +4540,7 @@
    "codes": [
     "BB126"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4550,8 +4559,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/86/87603078.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 6,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4560,7 +4569,7 @@
    "codes": [
     "BB92"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4587,7 +4596,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4614,7 +4623,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4633,15 +4642,15 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/42/87828290.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 13,
+   "status": "In stock",
    "section": "extras",
    "categories": [
     "Supplements & Accessories"
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-11-13T22:44:07Z",
    "is_new": false,
@@ -4660,19 +4669,19 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/43/87828291.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 13,
+   "status": "In stock",
    "section": "extras",
    "categories": [
     "Supplements & Accessories"
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": null,
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9578936",
@@ -4697,7 +4706,7 @@
    "codes": [
     "BB212"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4716,8 +4725,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/11/87828241.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4726,7 +4735,7 @@
    "codes": [
     "BB194"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -4745,7 +4754,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/4E/87840590.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -4755,7 +4764,7 @@
    "codes": [
     "BB225"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -4774,8 +4783,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/34/87474996.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 16,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4784,7 +4793,7 @@
    "codes": [
     "BB99"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4805,8 +4814,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/13/87474963.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 13,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -4815,7 +4824,7 @@
    "codes": [
     "BB87"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4844,7 +4853,7 @@
    "codes": [
     "BB72"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4875,7 +4884,7 @@
    "codes": [
     "BB31"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4907,7 +4916,7 @@
    "codes": [
     "BB175"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -4938,7 +4947,7 @@
    "codes": [
     "BB132"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -4959,7 +4968,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F9/87737849.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 10,
+   "stock_qty": 9,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -4969,7 +4978,7 @@
    "codes": [
     "BB82"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5000,7 +5009,7 @@
    "codes": [
     "BB156"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5031,7 +5040,7 @@
    "codes": [
     "BB157"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5060,7 +5069,7 @@
    "codes": [
     "BB201"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-23T20:32:30Z",
    "is_new": false,
@@ -5087,7 +5096,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5106,8 +5115,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EA/87474666.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5116,7 +5125,7 @@
    "codes": [
     "BB100"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5135,7 +5144,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/B3/87603123.jpg",
    "price": 9.0,
    "price_ex_vat": 7.5,
-   "stock_qty": 8,
+   "stock_qty": 7,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5145,7 +5154,7 @@
    "codes": [
     "BB139"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5174,7 +5183,7 @@
    "codes": [
     "BB34"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5193,8 +5202,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/DD/87474909.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 14,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5203,7 +5212,7 @@
    "codes": [
     "BB68"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5224,7 +5233,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/BF/87603135.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 5,
+   "stock_qty": 9,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5234,7 +5243,7 @@
    "codes": [
     "BB145"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5253,7 +5262,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/41/87474753.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 10,
+   "stock_qty": 9,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5263,7 +5272,7 @@
    "codes": [
     "BB32"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5294,7 +5303,7 @@
    "codes": [
     "BB154"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5323,7 +5332,7 @@
    "codes": [
     "BB179"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5344,7 +5353,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/D4/87720660.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5354,7 +5363,7 @@
    "codes": [
     "BB159"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5373,7 +5382,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/07/87474695.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 14,
+   "stock_qty": 12,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5383,7 +5392,7 @@
    "codes": [
     "BB18"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5414,7 +5423,7 @@
    "codes": [
     "BB109"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5433,7 +5442,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/01/87474689.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 3,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -5443,7 +5452,7 @@
    "codes": [
     "BB16"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5462,7 +5471,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E8/87474920.jpg",
    "price": 13.75,
    "price_ex_vat": 11.46,
-   "stock_qty": 59,
+   "stock_qty": 55,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5472,7 +5481,7 @@
    "codes": [
     "BB71"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5491,7 +5500,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/79/87475065.jpg",
    "price": 15.0,
    "price_ex_vat": 12.5,
-   "stock_qty": 23,
+   "stock_qty": 20,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5501,7 +5510,7 @@
    "codes": [
     "BB120"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5532,7 +5541,7 @@
    "codes": [
     "BB124"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5561,7 +5570,7 @@
    "codes": [
     "BB89"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5582,8 +5591,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/D8/87720664.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5592,7 +5601,7 @@
    "codes": [
     "BB161"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5613,7 +5622,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/AD/87603117.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 9,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5623,7 +5632,7 @@
    "codes": [
     "BB137"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5652,7 +5661,7 @@
    "codes": [
     "BB105"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5671,8 +5680,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/B8/87474872.jpg",
    "price": 6.5,
    "price_ex_vat": 5.42,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 5,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5681,7 +5690,7 @@
    "codes": [
     "BB58"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5702,8 +5711,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/C5/87720645.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5712,7 +5721,7 @@
    "codes": [
     "BB152"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5743,7 +5752,7 @@
    "codes": [
     "BB202"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5774,7 +5783,7 @@
    "codes": [
     "BB207"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5793,8 +5802,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/82/87474818.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 5,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5803,7 +5812,7 @@
    "codes": [
     "BB51"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5822,8 +5831,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F4/87737844.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 4,
-   "status": "In stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -5832,7 +5841,7 @@
    "codes": [
     "BB61"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5853,7 +5862,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/84/87603076.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 9,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5863,7 +5872,7 @@
    "codes": [
     "BB48"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5882,7 +5891,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E6/87474662.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 18,
+   "stock_qty": 17,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5892,7 +5901,7 @@
    "codes": [
     "BB10"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5914,7 +5923,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EE/87720686.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 5,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5924,7 +5933,7 @@
    "codes": [
     "BB171"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5943,7 +5952,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/33/87474739.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 5,
+   "stock_qty": 17,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5953,7 +5962,7 @@
    "codes": [
     "BB29"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -5972,7 +5981,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EB/87660011.jpg",
    "price": 7.5,
    "price_ex_vat": 6.25,
-   "stock_qty": 7,
+   "stock_qty": 6,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -5982,7 +5991,7 @@
    "codes": [
     "BB149"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6009,7 +6018,7 @@
    ],
    "first_seen": "2026-10-14T09:25:53Z",
    "codes": [],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6028,8 +6037,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/D0/87474896.jpg",
    "price": 4.5,
    "price_ex_vat": 3.75,
-   "stock_qty": 3,
-   "status": "Low stock",
+   "stock_qty": 6,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6038,7 +6047,7 @@
    "codes": [
     "BB65"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6059,8 +6068,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/BC/87720636.jpg",
    "price": 4.5,
    "price_ex_vat": 3.75,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 0,
+   "status": "Out of stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6069,7 +6078,7 @@
    "codes": [
     "BB28"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6091,7 +6100,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/F0/87720688.jpg",
    "price": 4.5,
    "price_ex_vat": 3.75,
-   "stock_qty": 12,
+   "stock_qty": 10,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6101,7 +6110,7 @@
    "codes": [
     "BB172"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6130,7 +6139,7 @@
    "codes": [
     "BB76"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6161,7 +6170,7 @@
    "codes": [
     "BB110"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6192,7 +6201,7 @@
    "codes": [
     "BB160"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6211,7 +6220,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/4E/87828302.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 3,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -6221,7 +6230,7 @@
    "codes": [
     "BB209"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6240,8 +6249,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/CD/87474893.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 16,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6250,7 +6259,7 @@
    "codes": [
     "BB64"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6269,8 +6278,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/30/87474992.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 11,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6279,7 +6288,7 @@
    "codes": [
     "BB98"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6298,7 +6307,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E4/87474660.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 8,
+   "stock_qty": 5,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6308,7 +6317,7 @@
    "codes": [
     "BB09"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6330,7 +6339,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/EA/87720682.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 1,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -6340,7 +6349,7 @@
    "codes": [
     "BB170"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6359,7 +6368,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/7C/87474812.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 6,
+   "stock_qty": 4,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6369,7 +6378,7 @@
    "codes": [
     "BB49"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6402,7 +6411,7 @@
    "codes": [
     "BB128"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6435,7 +6444,7 @@
    "codes": [
     "BB127"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6456,7 +6465,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/AF/87603119.jpg",
    "price": 6.0,
    "price_ex_vat": 5.0,
-   "stock_qty": 9,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6466,7 +6475,7 @@
    "codes": [
     "BB138"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6485,8 +6494,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E4/87814116.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 12,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6495,7 +6504,7 @@
    "codes": [
     "BB83"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6526,7 +6535,7 @@
    "codes": [
     "BB165"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6555,7 +6564,7 @@
    "codes": [
     "BB101"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6584,7 +6593,7 @@
    "codes": [
     "BB103"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -6613,7 +6622,7 @@
    "codes": [
     "BB102"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -6634,8 +6643,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/54/87757908.jpg",
    "price": 5.0,
    "price_ex_vat": 4.17,
-   "stock_qty": 2,
-   "status": "Low stock",
+   "stock_qty": 8,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6644,7 +6653,7 @@
    "codes": [
     "BB185"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6665,7 +6674,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/FD/87474685.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 3,
+   "stock_qty": 2,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -6675,7 +6684,7 @@
    "codes": [
     "BB15"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6696,7 +6705,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/D3/87474899.jpg",
    "price": 5.5,
    "price_ex_vat": 4.58,
-   "stock_qty": 4,
+   "stock_qty": 7,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6706,7 +6715,7 @@
    "codes": [
     "BB66"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6727,7 +6736,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/6C/87475052.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 1,
+   "stock_qty": 3,
    "status": "Low stock",
    "section": "models",
    "categories": [
@@ -6737,7 +6746,7 @@
    "codes": [
     "BB116"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-16T19:59:42Z",
    "is_new": false,
@@ -6756,7 +6765,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/1C/87474972.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 11,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6766,7 +6775,7 @@
    "codes": [
     "BB90"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6785,7 +6794,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/45/87475013.jpg",
    "price": 3.74,
    "price_ex_vat": 3.12,
-   "stock_qty": 10,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6795,7 +6804,7 @@
    "codes": [
     "BB104"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6814,8 +6823,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/70/87475056.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 3,
+   "status": "Low stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6824,11 +6833,11 @@
    "codes": [
     "BB117"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": "2026-10-30T21:37:51Z",
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9144265",
@@ -6845,8 +6854,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/45/87474757.jpg",
    "price": 6.74,
    "price_ex_vat": 5.62,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 10,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -6855,7 +6864,7 @@
    "codes": [
     "BB33"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6874,7 +6883,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/FF/87828223.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 8,
+   "stock_qty": 7,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6884,7 +6893,7 @@
    "codes": [
     "BB189"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6913,7 +6922,7 @@
    "codes": [
     "BB184"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6932,7 +6941,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/15/87474965.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 6,
+   "stock_qty": 5,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -6942,7 +6951,7 @@
    "codes": [
     "BB88"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6971,7 +6980,7 @@
    "codes": [
     "BB20"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -6990,7 +6999,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E5/87474917.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 4,
+   "stock_qty": 8,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -7000,7 +7009,7 @@
    "codes": [
     "BB70"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -7029,7 +7038,7 @@
    "codes": [
     "BB180"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -7050,7 +7059,7 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/A9/87603113.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 14,
+   "stock_qty": 13,
    "status": "In stock",
    "section": "models",
    "categories": [
@@ -7060,7 +7069,7 @@
    "codes": [
     "BB135"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -7082,8 +7091,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/34/87828020.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 0,
-   "status": "Out of stock",
+   "stock_qty": 4,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -7092,11 +7101,11 @@
    "codes": [
     "BB37"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
-   "restocked_at": null,
+   "restocked_at": "2026-11-28T22:52:52Z",
    "is_new": false,
-   "is_restocked": false
+   "is_restocked": true
   },
   {
    "id": "9414739",
@@ -7113,8 +7122,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/82/87603074.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 0,
+   "status": "Out of stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -7123,7 +7132,7 @@
    "codes": [
     "BB111"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": "2026-10-30T21:37:51Z",
    "is_new": false,
@@ -7152,7 +7161,7 @@
    "codes": [
     "BB56"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -7181,7 +7190,7 @@
    "codes": [
     "BB14"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,
@@ -7203,8 +7212,8 @@
    "image_full": "https://static.shop033.com/resources/E9/167913/picture/E8/87720680.jpg",
    "price": 5.75,
    "price_ex_vat": 4.79,
-   "stock_qty": 1,
-   "status": "Low stock",
+   "stock_qty": 14,
+   "status": "In stock",
    "section": "models",
    "categories": [
     "Miniatures"
@@ -7213,7 +7222,7 @@
    "codes": [
     "BB168"
    ],
-   "last_seen": "2026-11-22T22:36:44Z",
+   "last_seen": "2026-11-28T22:52:52Z",
    "listed": true,
    "restocked_at": null,
    "is_new": false,

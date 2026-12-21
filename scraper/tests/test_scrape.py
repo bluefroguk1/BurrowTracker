@@ -237,9 +237,20 @@ class EndToEnd(unittest.TestCase):
         # The Friday after: nothing new any more
         self.run_at("2026-11-06T18:45:00+00:00", "scheduled", p3)
         self.assertFalse(any(m["is_new"] for m in self.state()["models"]))
-        # 17:30 UTC in GMT is 17:30 UK -> too early
+        # Thursday's poll starts after midnight -> still runs, and Friday morning isn't a Friday poll
+        fridays = self.state()["friday_polls"]
+        self.run_at("2026-11-13T00:30:00+00:00", "scheduled", p3)
+        self.assertEqual(self.state()["last_poll"], "2026-11-13T00:30:00Z")
+        self.assertEqual(self.state()["friday_polls"], fridays)
+        # 17:30 UTC in GMT is 17:30 UK -> too early for Friday's poll
         s_before = scrape.DATA_FILE.read_text()
         self.run_at("2026-11-13T17:30:00+00:00", "scheduled", p3)
+        self.assertEqual(s_before, scrape.DATA_FILE.read_text())
+        # Friday's poll starts on Saturday morning -> runs once and counts as the Friday poll
+        self.run_at("2026-11-14T08:52:00+00:00", "scheduled", p3)
+        self.assertEqual(self.state()["friday_polls"], fridays + ["2026-11-14T08:52:00Z"])
+        s_before = scrape.DATA_FILE.read_text()
+        self.run_at("2026-11-14T09:51:00+00:00", "scheduled", p3)
         self.assertEqual(s_before, scrape.DATA_FILE.read_text())
 
     def test_sections_and_new_category_baseline(self):

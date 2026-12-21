@@ -10,7 +10,7 @@ Usage:
     python scraper/scrape.py --trigger manual      # used by "Run workflow"
 
 Rules:
-  * scheduled: runs once a day, at/after 18:30 UK time.
+  * scheduled: runs once per daily 18:30 UK slot, even if GitHub starts it after midnight.
   * manual:    always runs.
   * An item is flagged "New" if it first appeared after the Friday poll before
     the most recent one (i.e. it stays "New" for a week, until the next Friday).
@@ -413,16 +413,21 @@ def save_state(state: dict) -> None:
     DATA_FILE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def poll_slot(now: datetime) -> datetime:
+    """The latest 18:30 UK time at or before now - the daily poll a scheduled run belongs to."""
+    local = now.astimezone(UK)
+    slot = local.replace(hour=SCHEDULE_TIME[0], minute=SCHEDULE_TIME[1], second=0, microsecond=0)
+    return slot if slot <= local else slot - timedelta(days=1)
+
+
 def should_run(state: dict, trigger: str, now: datetime) -> tuple[bool, str]:
     if trigger == "manual":
         return True, "Manual poll."
-    # scheduled: once a day, from 18:30 UK time (the workflow fires at two UTC times to cover BST/GMT)
-    local = now.astimezone(UK)
-    if (local.hour, local.minute) < SCHEDULE_TIME:
-        return False, f"Skipped: scheduled polls run from 18:30 UK time (now {local:%a %H:%M})."
+    # The workflow fires at two UTC times (BST/GMT) and GitHub can start either many hours late.
+    slot = poll_slot(now)
     for p in state.get("polls", []):
-        if p.get("trigger") == "scheduled" and parse_iso(p["time"]).astimezone(UK).date() == local.date():
-            return False, "Skipped: today's scheduled poll has already run."
+        if p.get("trigger") == "scheduled" and parse_iso(p["time"]) >= slot:
+            return False, f"Skipped: the {slot:%a %d %b %H:%M} scheduled poll has already run."
     return True, "Scheduled daily poll."
 
 
@@ -442,7 +447,7 @@ def merge(state: dict, scraped: list[dict], trigger: str, now: datetime) -> tupl
     if first_run:
         state["seed_poll"] = stamp
         friday_polls.append(stamp)          # baseline: nothing is "new" on the first ever run
-    elif trigger == "scheduled" and now.astimezone(UK).weekday() == FRIDAY:
+    elif trigger == "scheduled" and poll_slot(now).weekday() == FRIDAY:
         friday_polls.append(stamp)
     friday_polls = friday_polls[-12:]
     cutoff = friday_polls[-2] if len(friday_polls) >= 2 else friday_polls[-1]

@@ -1,8 +1,8 @@
 name: Poll Oathsworn store
 
 on:
-  # Daily at 18:30 UK time. GitHub cron is UTC, so both times are listed and the
-  # scraper skips whichever one isn't 18:30 in the UK that day (BST vs GMT).
+  # Daily at 18:30 UK time. GitHub cron is UTC, so both times are listed (BST vs GMT) and
+  # the scraper polls once per 18:30 slot, however late GitHub starts the run.
   schedule:
     - cron: "30 17 * * *"
     - cron: "30 18 * * *"
@@ -27,10 +27,14 @@ jobs:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          ref: main   # a queued or re-run job must see the latest poll, not the commit it was triggered on
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -42,6 +46,7 @@ jobs:
         run: python scraper/scrape.py --trigger ${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }}
 
       - name: Commit updated data
+        id: commit
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,22 +56,31 @@ jobs:
           else
             git commit -m "Store poll $(date -u +'%Y-%m-%d %H:%M') UTC"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
   deploy:
     needs: poll
-    if: always() && (needs.poll.result == 'success' || needs.poll.result == 'skipped')
+    # Poll is skipped on a push (site edit); otherwise only deploy when there is new data.
+    if: ${{ !cancelled() && (needs.poll.result == 'skipped' || needs.poll.outputs.changed == 'true') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main   # pick up the data commit made by the poll job
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub sometimes can't see the artifact uploaded a second earlier, so wait and try once more.
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5

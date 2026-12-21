@@ -21,8 +21,8 @@ Live page: **https://bluefroguk1.github.io/BurrowTracker/**
 
 * **Automatic poll:** every day at 18:30 UK time (on Fridays that's just after the store's 6pm restock).
   GitHub's schedule runs in UTC, so the workflow fires at 17:30 and 18:30 UTC and the
-  scraper skips whichever one isn't 18:30 in the UK that day. GitHub can start scheduled
-  runs a few minutes late.
+  scraper polls once per 18:30 slot. GitHub can start scheduled runs many hours late; a run that
+  starts after midnight still counts as the previous evening's poll.
 * **Manual poll (repo owner only):** Actions → *Poll Oathsworn store* → **Run workflow**. It always runs.
   The page has no poll button, so visitors can't start polls.
 * **New models:** a model gets a **New** badge and goes to the top of the table if it first

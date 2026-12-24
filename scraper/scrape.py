@@ -54,8 +54,9 @@ SCHEDULE_TIME = (18, 30)          # daily scheduled poll, UK local time
 REQUEST_DELAY_S = 1.0             # be polite: one page per second
 MAX_PAGES = 60
 LOW_STOCK = 3                     # 1..LOW_STOCK units => "Low stock"
-USER_AGENT = ("Mozilla/5.0 (compatible; BurrowTracker/1.1; weekly stock check; "
+USER_AGENT = ("Mozilla/5.0 (compatible; BurrowTracker/1.1; daily stock check; "
               "+https://github.com/bluefroguk1/BurrowTracker)")
+ROBOTS_NAME = "BurrowTracker"     # robotparser would only see "Mozilla" in the full USER_AGENT
 
 SIZES = {"small": "Small", "medium": "Medium", "large": "Large",
          "massive": "Massive", "enormous": "Enormous"}
@@ -100,7 +101,7 @@ NON_SPECIES = {
     "tunneljack": "Tunneljack",
 }
 
-# Tags that can appear as a second species (e.g. "Medium, Stoat, Weasel").
+# Tags shown as species. Any other unknown tag goes in the Tags column.
 SPECIES = {
     "mouse", "dormouse", "shrew", "bird", "sparrow", "bat", "newt", "grubs",
     "hedgehog", "squirrel", "mole", "weasel", "stoat", "black rat", "rat",
@@ -168,8 +169,6 @@ def parse_title(title: str) -> dict:
             f = FACTIONS[low]
             if f not in factions:
                 factions.append(f)
-        elif not species:
-            species.append(title_case(tag))
         elif low in SPECIES:
             species.append(title_case(tag))
         else:
@@ -263,6 +262,8 @@ def load_robots(session: requests.Session) -> None:
     _robots = RobotFileParser()
     try:
         resp = session.get(ROBOTS_URL, timeout=30)
+        if resp.status_code == 429 or resp.status_code >= 500:
+            raise StoreBusy(f"store answered {resp.status_code} for robots.txt, so its rules are unknown")
         _robots.parse(resp.text.splitlines() if resp.status_code == 200 else [])
     except requests.RequestException as exc:
         print(f"  could not read robots.txt ({exc}); continuing with the default category pages only")
@@ -270,7 +271,7 @@ def load_robots(session: requests.Session) -> None:
 
 
 def fetch(session: requests.Session, url: str) -> str:
-    if _robots is not None and not _robots.can_fetch(USER_AGENT, url):
+    if _robots is not None and not _robots.can_fetch(ROBOTS_NAME, url):
         raise RuntimeError(f"robots.txt disallows {url} - not fetching it")
     for attempt in range(2):
         try:
@@ -361,7 +362,7 @@ def scrape(session: requests.Session, previous: dict[str, dict] | None = None,
             fresh = [i for i in items if i["id"] not in cat_ids]
             print(f"  {label} page {page}/{last}: {len(items)} items")
             if not fresh:
-                break  # past the end, or the site repeated a page
+                raise RuntimeError(f"{label} page {page} of {last} was empty or repeated")
             for i in fresh:
                 cat_ids.add(i["id"])
                 rec = seen.setdefault(i["id"], {**i, "section": section, "categories": []})
@@ -423,7 +424,7 @@ def poll_slot(now: datetime) -> datetime:
 def should_run(state: dict, trigger: str, now: datetime) -> tuple[bool, str]:
     if trigger == "manual":
         return True, "Manual poll."
-    # The workflow fires at two UTC times (BST/GMT) and GitHub can start either many hours late.
+    # The workflow also fires a backup run, and GitHub can start either many hours late.
     slot = poll_slot(now)
     for p in state.get("polls", []):
         if p.get("trigger") == "scheduled" and parse_iso(p["time"]) >= slot:
@@ -432,10 +433,7 @@ def should_run(state: dict, trigger: str, now: datetime) -> tuple[bool, str]:
 
 
 def load_codes() -> dict[str, list[str]]:
-    try:
-        return json.loads(CODES_FILE.read_text(encoding="utf-8")).get("codes", {})
-    except (OSError, ValueError):
-        return {}
+    return json.loads(CODES_FILE.read_text(encoding="utf-8"))["codes"]
 
 
 def merge(state: dict, scraped: list[dict], trigger: str, now: datetime) -> tuple[dict, int, int, int]:
@@ -524,7 +522,7 @@ def main() -> int:
     session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en-GB,en;q=0.9"})
     try:
         scraped = scrape(session, {m["id"]: m for m in state.get("models", [])}, now)
-    except StoreBusy as exc:
+    except RuntimeError as exc:  # includes StoreBusy
         summary(f"Stopped early: {exc}. Nothing was changed; the next poll will try again.")
         return 1
 

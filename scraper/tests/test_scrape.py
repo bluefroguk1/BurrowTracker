@@ -62,11 +62,7 @@ class FakeSession:
         assert "/Listing/" not in url, "scraper must not use robots-disallowed URLs"
         cid, n = (int(x) for x in url.split("/c/")[1].split("/")[:2])
         self.calls.append((cid, n))
-        nested = isinstance(next(iter(self.pages.values())), dict)
-        if nested:
-            cat = self.pages.get(cid, {1: EMPTY})
-        else:
-            cat = self.pages if cid == 4555401 else {1: EMPTY}
+        cat = self.pages[cid] if isinstance(next(iter(self.pages.values())), dict) else self.pages
         return FakeResp(cat.get(n, cat[max(cat)]))  # site repeats last page
 
 
@@ -100,6 +96,10 @@ class ParseTitle(unittest.TestCase):
         r = scrape.parse_title("Mist-ghasts 2 - Mouse, Squirrel & Bird (Small, Medium, Ghast, Undead, Mouse, Squirrel, Bird)")
         self.assertEqual((r["size"], r["species"], r["factions"]), ("Small / Medium", "Mouse / Squirrel / Bird", ["Undead"]))
         self.assertEqual(r["tags"], ["Mist Ghast"])
+
+    def test_unknown_tag_is_not_a_species(self):
+        r = scrape.parse_title("Fox Bard (Medium, Bard, Fox)")
+        self.assertEqual((r["species"], r["tags"]), ("Fox", ["Bard"]))
 
     def test_no_tags(self):
         r = scrape.parse_title("Burrows & Badgers Starter Band A")
@@ -150,6 +150,22 @@ class Politeness(unittest.TestCase):
             scrape.fetch(sess, scrape.BASE + "/Listing/Category/?categoryId=1&page=1")
         scrape.fetch(sess, scrape.LISTING_URL.format(cid=4555401, page=1, slug="miniatures"))
 
+    def test_robots_can_name_us(self):
+        class Named(FakeSession):
+            def get(self, url, timeout=None):
+                return FakeResp("User-agent: BurrowTracker\nDisallow: /\n")
+        sess = Named({1: EMPTY})
+        scrape.load_robots(sess)
+        with self.assertRaisesRegex(RuntimeError, "robots.txt disallows"):
+            scrape.fetch(sess, scrape.BASE + "/c/1/1/x.html")
+
+    def test_robots_server_error_stops(self):
+        class Broken(FakeSession):
+            def get(self, url, timeout=None):
+                r = FakeResp(""); r.status_code = 500; return r
+        with self.assertRaises(scrape.StoreBusy):
+            scrape.load_robots(Broken({1: EMPTY}))
+
     def test_busy_stops(self):
         class Busy(FakeSession):
             def get(self, url, timeout=None):
@@ -166,13 +182,18 @@ class EndToEnd(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         scrape.DATA_FILE = Path(self.tmp.name) / "models.json"
         scrape.REQUEST_DELAY_S = 0
+        self.categories, self.codes_file = scrape.CATEGORIES, scrape.CODES_FILE
 
     def tearDown(self):
+        scrape.CATEGORIES, scrape.CODES_FILE = self.categories, self.codes_file
         self.tmp.cleanup()
         os.environ.pop("BB_NOW", None)
 
     def run_at(self, when, trigger, pages, products=None):
         os.environ["BB_NOW"] = when
+        # Only scrape the categories this test provides pages for (Miniatures if it gives plain pages).
+        nested = isinstance(next(iter(pages.values())), dict)
+        scrape.CATEGORIES = [c for c in self.categories if c[0] in (pages if nested else [4555401])]
         scrape.requests.Session = lambda: FakeSession(pages, products)
         sys.argv = ["scrape.py", "--trigger", trigger]
         return scrape.main()
@@ -256,9 +277,7 @@ class EndToEnd(unittest.TestCase):
     def test_sections_and_new_category_baseline(self):
         mini = {1: page([item("1", "A (Small, Mouse)"), item("9363670", "Burrows & Badgers Starter Band A", qty=0)], 1)}
         # State from before extras were tracked: Miniatures only
-        saved, scrape.CATEGORIES = scrape.CATEGORIES, scrape.CATEGORIES[:1]
         self.run_at("2026-10-09T17:30:00+00:00", "scheduled", {4555401: mini})
-        scrape.CATEGORIES = saved
         rules = {1: page([item("9253895", "Burrows & Badgers 2nd Edition Hardback Rulebook", price="25.00", vat="0.00"),
                           item("9363670", "Burrows & Badgers Starter Band A", qty=0)], 1)}
         acc = {1: page([item("9583388", "Burrows & Badgers Roster Pad")], 1)}
@@ -283,6 +302,22 @@ class EndToEnd(unittest.TestCase):
         # Band contents come from cache on the second run (product page not re-fetched)
         self.assertEqual(len(by["9363670"]["contents"]), 5)
         self.assertEqual(by["9363670"]["contents_checked"], "2026-10-14T09:00:00Z")
+
+    def test_empty_page_changes_nothing(self):
+        pages = {n: page([item(str(n * 10 + i), f"M{n}{i} (Small, Mouse)") for i in range(5)], 6) for n in range(1, 7)}
+        self.assertEqual(self.run_at("2026-10-14T09:00:00+00:00", "manual", pages), 0)
+        before = scrape.DATA_FILE.read_text()
+        self.assertEqual(self.run_at("2026-10-14T11:00:00+00:00", "manual", {**pages, 5: EMPTY}), 1)
+        extras = {4555401: pages, 4562767: {1: EMPTY}}
+        self.assertEqual(self.run_at("2026-10-14T12:00:00+00:00", "manual", extras), 1)
+        self.assertEqual(before, scrape.DATA_FILE.read_text())
+
+    def test_broken_codes_file_changes_nothing(self):
+        scrape.CODES_FILE = Path(self.tmp.name) / "codes.json"
+        scrape.CODES_FILE.write_text('{"codes": {"1": ["BB01"],}}')
+        with self.assertRaises(ValueError):
+            self.run_at("2026-10-14T09:00:00+00:00", "manual", {1: page([item("1", "A (Small, Mouse)")], 1)})
+        self.assertFalse(scrape.DATA_FILE.exists())
 
     def test_abort_on_collapse(self):
         many = {1: page([item(str(i), f"M{i} (Small, Mouse)") for i in range(1, 41)], 1)}

@@ -33,18 +33,12 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root {
     --bg: #17140f; --surface: #201c16; --surface-2: #2a251d; --ink: #efe6d6; --ink-2: #c4b8a4;
     --ink-3: #8f8473; --line: #3a3328; --accent: #d39a62; --accent-ink: #1b1510; --new: #ef7a52;
     --ok: #8fcf98; --ok-bg: #1f3323; --low: #e7bb5c; --low-bg: #3a2f14; --out: #ef8f86; --out-bg: #3d1f1c;
     --gone: #aaa293; --gone-bg: #2c2923; --focus: #e2a25a; --shadow: none; color-scheme: dark;
   }
-}
-:root[data-theme="dark"] {
-  --bg: #17140f; --surface: #201c16; --surface-2: #2a251d; --ink: #efe6d6; --ink-2: #c4b8a4;
-  --ink-3: #8f8473; --line: #3a3328; --accent: #d39a62; --accent-ink: #1b1510; --new: #ef7a52;
-  --ok: #8fcf98; --ok-bg: #1f3323; --low: #e7bb5c; --low-bg: #3a2f14; --out: #ef8f86; --out-bg: #3d1f1c;
-  --gone: #aaa293; --gone-bg: #2c2923; --focus: #e2a25a; --shadow: none; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -62,8 +56,6 @@ h1 { font: 700 clamp(28px, 4vw, 40px)/1.05 "Cormorant Garamond", Georgia, serif;
 .btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink);
   border-radius: 8px; padding: 7px 12px; font: 600 13px Inter, sans-serif; text-decoration: none; cursor: pointer; }
 .btn.ghost { background: transparent; color: var(--accent); }
-.btn[aria-disabled="true"] { opacity: .55; pointer-events: none; }
-.hint { font-size: 12px; color: var(--ink-3); text-align: right; max-width: 34ch; }
 
 
 .filters { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 14px 0 12px; border-bottom: 1px solid var(--line); }
@@ -96,6 +88,8 @@ tr.is-new td { background: color-mix(in srgb, var(--new) 7%, var(--surface)); }
 tr.is-new td:first-child { box-shadow: inset 3px 0 0 var(--new); }
 tr.gone td { opacity: .6; }
 .thumb { width: 64px; height: 64px; border-radius: 8px; background: var(--surface-2); display: block; object-fit: contain; cursor: zoom-in; border: 1px solid var(--line); }
+.zoom { all: unset; display: block; border-radius: 8px; }
+.zoom:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .thumb.missing { cursor: default; }
 .name { font-weight: 600; }
 .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
@@ -162,7 +156,6 @@ footer { color: var(--ink-3); font-size: 13px; padding: 0 0 40px; }
   .frow { grid-template-columns: 1fr 1fr; }
   .frow label:first-child { grid-column: 1 / -1; }
   .meta { align-items: flex-start; }
-  .hint { text-align: left; }
   thead { display: none; }
   table, tbody, tr, td { display: block; }
   table { background: transparent; border: 0; box-shadow: none; }
@@ -192,7 +185,7 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
   <div class="wrap head">
     <div>
       <h1>Burrows &amp; Badgers Models</h1>
-      <p class="sub">Every miniature, rulebook, starter band and accessory in the Oathsworn Miniatures store, in one searchable list. Updated every evening at 6:30pm.</p>
+      <p class="sub">Every miniature, rulebook, starter band and accessory in the Oathsworn Miniatures store, in one searchable list. Updated every evening.</p>
     </div>
     <div class="meta" id="meta">
       <div>Loading…</div>
@@ -293,6 +286,7 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
 
   let data = { models: [] };
   let extras = [];
+  let noData = "No data yet.";
   let byId = {};
   const isExtra = (m) => m.section === "extras" || (!m.section && /starter band/i.test(m.title || ""));
   const isBand = (m) => Array.isArray(m.contents) || /starter band/i.test(m.title || "");
@@ -308,25 +302,10 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
   function renderMeta() {
     const nf = nextCheck();
     $("meta").innerHTML = (data.last_poll ? `
-      <div>Last checked <b>${esc(ukTime(data.last_poll, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }))}</b></div>` : `<div>No data yet.</div>`) + `
-      <div>Next check: <b>${esc(ukTime(nf.toISOString(), { weekday: "short", day: "numeric", month: "short" }))}, 18:30</b></div>`;
+      <div>Last checked <b>${esc(ukTime(data.last_poll, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }))}</b></div>` : `<div>${noData}</div>`) + `
+      <div>Next check: <b>${esc(ukTime(nf.toISOString(), { weekday: "short", day: "numeric", month: "short" }))}, from 18:30</b></div>`;
   }
 
-  // The ten Allegiances in the 2nd Edition rulebook - the only values shown as factions.
-  const VALID_FACTIONS = ["Royalists", "Rogues", "Freebeasts", "Kindred", "Witch Hunters", "Wildlings",
-    "Arcane Conclave", "Undead", "Routiers", "Hillfolk"];
-  const FACTION_ALIASES = { "Hillfolk Clans": "Hillfolk", "Old Ones": "Wildlings" };
-  function normalise(m) {
-    // Data from older polls may hold store tags in "factions"; move them to tags.
-    const fac = [], tags = [...(m.tags || [])];
-    for (const f of m.factions || []) {
-      const v = FACTION_ALIASES[f] || f;
-      if (VALID_FACTIONS.includes(v)) { if (!fac.includes(v)) fac.push(v); }
-      else if (v !== "Unaligned" && !tags.includes(v)) tags.push(v);
-    }
-    m.factions = fac; m.tags = tags;
-    return m;
-  }
   function factionText(m) { return (m.factions || []).join(", "); }
   // Catalogue codes: "BB12", "BB01, BB75", or a run like "BB214–BB218" for a starter band.
   function codeText(m) {
@@ -353,7 +332,7 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
 
   function fillFilters() {
     const ms = data.models;
-    fill($("fFaction"), ms.flatMap((m) => m.factions || []).filter((f) => VALID_FACTIONS.includes(f)), store.get("fFaction"));
+    fill($("fFaction"), ms.flatMap((m) => m.factions || []), store.get("fFaction"));
     fill($("fTag"), ms.flatMap((m) => m.tags || []), store.get("fTag"));
     fill($("fSpecies"), ms.flatMap((m) => (m.species || "").split(" / ")), store.get("fSpecies"));
     const sizes = [...new Set(ms.map((m) => m.size).filter(Boolean))].sort((a, b) => (SIZE_ORDER[a] || 9) - (SIZE_ORDER[b] || 9));
@@ -399,6 +378,17 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
     return (a.name || "").localeCompare(b.name || "");
   }
 
+  function thumb(m) {
+    return m.image
+      ? `<button class="zoom" type="button" aria-label="Enlarge image of ${esc(m.name)}"><img class="thumb" loading="lazy" src="${esc(m.image)}" data-full="${esc(m.image_full || m.image)}" alt="${esc(m.name)}" referrerpolicy="no-referrer"></button>`
+      : `<span class="thumb missing" aria-hidden="true"></span>`;
+  }
+  function openZoom(e) {
+    const img = e.target.closest(".zoom")?.querySelector("img"); if (!img) return;
+    $("zoomImg").src = img.dataset.full; $("zoomImg").alt = img.alt; $("zoomCap").textContent = img.alt;
+    $("zoom").showModal();
+  }
+
   function row(m) {
     const cls = [m.is_new ? "is-new" : "", m.listed === false ? "gone" : ""].join(" ");
     const statusCls = STATUS_CLASS[m.status] || "s-unk";
@@ -406,12 +396,9 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
     const badges = (m.is_new ? `<span class="badge new">New</span>` : "") + (m.is_restocked ? `<span class="badge back">Back in stock</span>` : "");
     const tags = (m.tags || []).length ? `<div class="tags">${m.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : "";
     const facCell = (m.factions || []).length ? esc(factionText(m)) : `<span style="color:var(--ink-3)" title="No allegiance tag in the store">–</span>`;
-    const img = m.image
-      ? `<img class="thumb" loading="lazy" src="${esc(m.image)}" data-full="${esc(m.image_full || m.image)}" alt="${esc(m.name)}" referrerpolicy="no-referrer">`
-      : `<span class="thumb missing" aria-hidden="true"></span>`;
     const metaLine = [codeText(m), factionText(m), m.species, m.size].filter(Boolean).map(esc).join(" · ");
     return `<tr class="${cls}">
-      <td class="c-img">${img}</td>
+      <td class="c-img">${thumb(m)}</td>
       <td class="c-code">${codeText(m) ? esc(codeText(m)) : `<span style="color:var(--ink-3)">–</span>`}</td>
       <td class="c-name">${badges}<span class="name">${esc(m.name)}</span></td>
       <td class="c-meta">${metaLine}</td>
@@ -443,7 +430,7 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
   function render() {
     const list = data.models.filter(matches).sort(cmp);
     $("rows").innerHTML = list.length ? list.map(row).join("")
-      : `<tr><td colspan="11" class="empty">${data.models.length ? "No models match these filters." : "No data yet. Run the first poll to fill the table."}</td></tr>`;
+      : `<tr><td colspan="11" class="empty">${data.models.length ? "No models match these filters." : noData}</td></tr>`;
     $("count").textContent = `${list.length} of ${data.models.filter((m) => m.listed !== false).length} models`;
     document.querySelectorAll("th[data-key]").forEach((th) => {
       const on = th.dataset.key === sort.key;
@@ -473,16 +460,12 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
     else $("fStatus").value = $("fStatus").value === k ? "" : k;
     render();
   });
-  $("rows").addEventListener("click", (e) => {
-    const img = e.target.closest("img.thumb"); if (!img) return;
-    $("zoomImg").src = img.dataset.full; $("zoomImg").alt = img.alt; $("zoomCap").textContent = img.alt;
-    $("zoom").showModal();
-  });
+  $("rows").addEventListener("click", openZoom);
   $("rows").addEventListener("error", (e) => {
     const img = e.target;
     if (img.tagName !== "IMG") return;
     if (img.dataset.full && img.src !== img.dataset.full && !img.dataset.retried) { img.dataset.retried = 1; img.src = img.dataset.full; return; }
-    const ph = document.createElement("span"); ph.className = "thumb missing"; ph.title = "Image unavailable"; img.replaceWith(ph);
+    const ph = document.createElement("span"); ph.className = "thumb missing"; ph.title = "Image unavailable"; (img.closest(".zoom") || img).replaceWith(ph);
   }, true);
   $("zoomClose").addEventListener("click", () => $("zoom").close());
   $("zoom").addEventListener("click", (e) => { if (e.target === $("zoom")) $("zoom").close(); });
@@ -522,13 +505,10 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
   }
   function card(m) {
     const band = isBand(m);
-    const img = m.image
-      ? `<img class="thumb" loading="lazy" src="${esc(m.image)}" data-full="${esc(m.image_full || m.image)}" alt="${esc(m.name)}" referrerpolicy="no-referrer">`
-      : `<span class="thumb missing" aria-hidden="true"></span>`;
     const badges = (m.is_new ? `<span class="badge new">New</span>` : "") + (m.is_restocked ? `<span class="badge back">Back in stock</span>` : "");
     const qty = m.listed !== false && m.stock_qty > 0 ? `<span class="qty" style="display:inline;margin:0">${m.stock_qty} available</span>` : "";
     return `<article class="card ${band ? "band" : ""} ${m.is_new ? "is-new" : ""}">
-      <div class="top">${img}<div>
+      <div class="top">${thumb(m)}<div>
         <div class="cat">${esc(categoryOf(m))}${codeText(m) ? ` · ${esc(codeText(m))}` : ""}</div>
         <div>${badges}<span class="name">${esc(m.name)}</span></div>
         <div class="row"><span class="price">${gbp(m.price)}${m.price_ex_vat != null && m.price !== m.price_ex_vat ? `<small>${gbp(m.price_ex_vat)} ex VAT</small>` : ""}</span>
@@ -552,7 +532,7 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
       return true;
     }).sort((a, b) => (a.is_new !== b.is_new ? (a.is_new ? -1 : 1) : (isBand(b) - isBand(a)) || categoryOf(a).localeCompare(categoryOf(b)) || a.name.localeCompare(b.name)));
     $("xgrid").innerHTML = list.length ? list.map(card).join("")
-      : `<div class="empty" style="grid-column:1/-1">${extras.length ? "Nothing matches these filters." : "No rules or accessories yet. They'll appear after the next poll."}</div>`;
+      : `<div class="empty" style="grid-column:1/-1">${extras.length ? "Nothing matches these filters." : noData}</div>`;
     $("xcount").textContent = `${list.length} of ${extras.filter((m) => m.listed !== false).length} items`;
     ["xq", "xCat", "xStatus"].forEach((id) => store.set(id, $(id).value));
   }
@@ -585,20 +565,16 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
   });
   window.addEventListener("hashchange", () => showView(currentView()));
   ["xq", "xCat", "xStatus"].forEach((id) => $(id).addEventListener("input", renderExtras));
-  $("xgrid").addEventListener("click", (e) => {
-    const img = e.target.closest("img.thumb"); if (!img) return;
-    $("zoomImg").src = img.dataset.full; $("zoomImg").alt = img.alt; $("zoomCap").textContent = img.alt;
-    $("zoom").showModal();
-  });
+  $("xgrid").addEventListener("click", openZoom);
   $("xgrid").addEventListener("error", (e) => {
     const img = e.target; if (img.tagName !== "IMG") return;
-    const ph = document.createElement("span"); ph.className = img.className.includes("mini") ? "mini ph" : "thumb missing"; img.replaceWith(ph);
+    const ph = document.createElement("span"); ph.className = img.className.includes("mini") ? "mini ph" : "thumb missing"; (img.closest(".zoom") || img).replaceWith(ph);
   }, true);
 
   function fetchData() {
-    const get = (url, fallback) => fetch(url + "?v=" + Date.now(), { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : fallback)).catch(() => fallback);
-    return Promise.all([get("data/models.json", { models: [] }), get("data/catalogue_codes.json", { codes: {} })])
+    const get = (url) => fetch(url + "?v=" + Date.now(), { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); });
+    return Promise.all([get("data/models.json"), get("data/catalogue_codes.json").catch(() => null)])
       .then(([d, c]) => {
         // Older data files have no codes yet; fill them in from the mapping.
         const map = (c && c.codes) || {};
@@ -608,14 +584,16 @@ td.c-code { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(
   }
   function applyData(d) {
     data = d && Array.isArray(d.models) ? d : { models: [] };
-    const all = data.models.map(normalise);
+    const all = data.models;
     byId = Object.fromEntries(all.map((m) => [m.id, m]));
     extras = all.filter(isExtra);
     data.models = all.filter((m) => !isExtra(m));
     if (data.source) $("src").href = data.source;
     fillFilters(); renderMeta(); render(); fillExtras(); renderExtras(); renderTabs();
   }
-  fetchData().then((d) => { applyData(d); showView(currentView()); });
+  fetchData()
+    .catch((err) => { console.error(err); noData = "Couldn't load the data. Please refresh the page."; return null; })
+    .then((d) => { applyData(d); showView(currentView()); });
 })();
 </script>
 </body>

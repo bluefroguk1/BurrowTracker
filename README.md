@@ -20,9 +20,8 @@ Live page: **https://bluefroguk1.github.io/BurrowTracker/**
 | Data (written by the scraper) | `docs/data/models.json` |
 
 * **Automatic poll:** every day at 18:30 UK time (on Fridays that's just after the store's 6pm restock).
-  GitHub's schedule runs in UTC, so the workflow fires at 17:30 and 18:30 UTC and the
-  scraper polls once per 18:30 slot. GitHub can start scheduled runs many hours late; a run that
-  starts after midnight still counts as the previous evening's poll.
+  A backup run at 20:30 only polls if the first one didn't happen. GitHub can start scheduled runs
+  many hours late; a run that starts after midnight still counts as the previous evening's poll.
 * **Manual poll (repo owner only):** Actions → *Poll Oathsworn store* → **Run workflow**. It always runs.
   The page has no poll button, so visitors can't start polls.
 * **New models:** a model gets a **New** badge and goes to the top of the table if it first
@@ -31,8 +30,8 @@ Live page: **https://bluefroguk1.github.io/BurrowTracker/**
   Models restocked from zero get a **Back in stock** badge on the same basis.
 * **Stock:** read from the store's listing pages. 0 = Out of stock, 1–3 = Low stock, otherwise In stock.
 * **Removed models** stay in the data as "No longer listed". They're hidden by default; untick the box to show them.
-* **Safety check:** if a poll finds fewer than half the models seen last time (site down or layout
-  changed), the data is left unchanged and the run is marked as failed.
+* **Safety check:** if a store page comes back empty, or a poll finds fewer than half the models seen
+  last time (site down or layout changed), the data is left unchanged and the run is marked as failed.
 
 ### Being polite to the store
 
@@ -59,6 +58,7 @@ Live page: **https://bluefroguk1.github.io/BurrowTracker/**
 * Store categories scraped: `CATEGORIES` in `scraper/scrape.py` (each one goes to the "models" or "extras" tab).
   When you add a category, its existing items count as the baseline, so they aren't all marked New.
 * Factions: only the ten rulebook Allegiances (`VALID_FACTIONS` in `scraper/scrape.py`); `FACTIONS` maps store tags onto them.
+  Species: `SPECIES` lists the known ones; add new animals there.
   Every other store tag (City Watch, Pirates, Rare Beast…) goes in the Tags column (`NON_SPECIES` tidies their names).
 * Catalogue codes (BB01…): `docs/data/catalogue_codes.json` maps store product IDs to codes from the
   [February 2025 catalogue](https://burrowsandbadgers.com/downloads/burrows&badgers-catalogue-february2025.pdf).
